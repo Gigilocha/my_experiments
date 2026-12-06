@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-06T19:41:07.294393+00:00",
+  "config_hash": "777175050e6a6247e37c52cf4cfa8322bed4b98467bb6d4f203c525f161240e4",
+  "tokenizer_vocab_size": 32000,
+  "dtype": "int16",
+  "train": {
+    "total_tokens": 102846668,
+    "total_docs": 89647,
+    "avg_doc_length_tokens": 1147.24,
+    "sources": {
+      "ru/ru_fineweb": {
+        "tokens": 71921445,
+        "docs": 62484,
+        "avg_len": 1151.04
+      },
+      "en/en_fineweb_edu": {
+        "tokens": 30925223,
+        "docs": 27163,
+        "avg_len": 1138.51
+      }
+    }
+  },
+  "val": {
+    "total_tokens": 11981585,
+    "total_docs": 9925,
+    "avg_doc_length_tokens": 1207.21,
+    "sources": {
+      "ru/ru_fineweb": {
+        "tokens": 8471435,
+        "docs": 7001,
+        "avg_len": 1210.03
+      },
+      "en/en_fineweb_edu": {
+        "tokens": 3510150,
+        "docs": 2924,
+        "avg_len": 1200.46
+      }
+    }
+  },
+  "tokenizer": {
+    "path": "output\\tokenizer",
+    "vocab_size": 32000,
+    "config_hash": "97a49564d1f4e2b9561b09d94c67d8eda2081b792683bda91d85b986059f4bfd"
+  },
+  "timing": {
+    "started_at": "2026-12-06T19:37:22.580249+00:00",
+    "finished_at": "2026-12-06T19:41:07.294393+00:00",
+    "duration_seconds": 224.71,
+    "tokens_per_second": 510997
+  }
+}

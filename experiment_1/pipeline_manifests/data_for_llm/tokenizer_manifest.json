@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-12-06T19:33:51.580469+00:00",
+  "config_hash": "97a49564d1f4e2b9561b09d94c67d8eda2081b792683bda91d85b986059f4bfd",
+  "algorithm": "bpe",
+  "library": "tokenizers",
+  "type": "multilingual",
+  "languages": [
+    "ru",
+    "en"
+  ],
+  "language_prop": {
+    "ru": 0.7,
+    "en": 0.3
+  },
+  "vocab_size_requested": 32000,
+  "vocab_size_actual": 32000,
+  "sample_chars_requested": 10000000,
+  "sample_chars_actual": 9999719,
+  "sample_sha256": "7720ddcc134343fef4fc378bbb08cb689e4cf8f5b30fc3eec05c9737bbca8a40",
+  "special_tokens": {
+    "bos": "<|bos|>",
+    "eos": "<|eos|>",
+    "pad": "<|pad|>",
+    "unk": "<|unk|>",
+    "user_start": "<|user_start|>",
+    "user_end": "<|user_end|>",
+    "assistant_start": "<|assistant_start|>",
+    "assistant_end": "<|assistant_end|>"
+  },
+  "sample_sources": {
+    "ru/ru_fineweb": 6999912,
+    "en/en_fineweb_edu": 2999807
+  },
+  "training_params": {
+    "show_progress": true
+  },
+  "evaluation": {
+    "compression_ratio": 4.04,
+    "tokens_per_word": 1.68,
+    "roundtrip_success_rate": 1.0,
+    "total_texts_evaluated": 1923
+  },
+  "timing": {
+    "started_at": "2026-12-06T19:33:40.877008+00:00",
+    "finished_at": "2026-12-06T19:33:51.556520+00:00",
+    "duration_seconds": 10.68
+  }
+}

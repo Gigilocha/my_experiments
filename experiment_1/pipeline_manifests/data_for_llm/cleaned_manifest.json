@@ -1,0 +1,118 @@
+{
+  "created_at": "2026-12-06T19:33:40.831724+00:00",
+  "run_id": "2026-12-06_192935",
+  "config_hash": "777175050e6a6247e37c52cf4cfa8322bed4b98467bb6d4f203c525f161240e4",
+  "cleaning_rules": {
+    "prose": {
+      "make_min_length": {
+        "min_chars": 512
+      },
+      "normalize_newlines": {},
+      "fix_encoding": {},
+      "unicode_nfc": {},
+      "strip_control": {},
+      "strip_html": {},
+      "spacelike": {},
+      "spaces": {},
+      "space_nl": {},
+      "newlines": {},
+      "drop_empty_brackets": {},
+      "drop_empty_quotes": {},
+      "collapse_repeats": {
+        "max_run": 3
+      },
+      "language_id": {
+        "min_confidence": 0.8,
+        "sample_chars": 2000
+      },
+      "quality": {
+        "min_alpha_ratio": 0.6,
+        "min_unique_ratio": 0.3,
+        "max_digit_ratio": 0.1,
+        "min_word_length": 2.0,
+        "max_word_length": 15.0
+      }
+    },
+    "code": {
+      "normalize_newlines": {},
+      "unicode_nfc": {},
+      "strip_control": {}
+    }
+  },
+  "cleaning_params": {
+    "val_split_ratio": 0.1,
+    "split_salt": "v1"
+  },
+  "planned_chars_by_source": {
+    "ru/ru_fineweb": 315000000,
+    "en/en_fineweb_edu": 135000000
+  },
+  "written_by_source": {
+    "ru/ru_fineweb": {
+      "train": {
+        "chars": 281679093,
+        "docs": 62484,
+        "shards": 1,
+        "bytes": 514524051
+      },
+      "val": {
+        "chars": 33011752,
+        "docs": 7001,
+        "shards": 1,
+        "bytes": 60246563
+      }
+    },
+    "en/en_fineweb_edu": {
+      "train": {
+        "chars": 121162645,
+        "docs": 27163,
+        "shards": 1,
+        "bytes": 124309063
+      },
+      "val": {
+        "chars": 13702888,
+        "docs": 2924,
+        "shards": 1,
+        "bytes": 14048492
+      }
+    }
+  },
+  "shortfalls": [
+    {
+      "lang": "ru",
+      "source": "ru_fineweb",
+      "written": 314690845,
+      "budget": 315000000,
+      "completion_pct": 99.9
+    },
+    {
+      "lang": "en",
+      "source": "en_fineweb_edu",
+      "written": 134865533,
+      "budget": 135000000,
+      "completion_pct": 99.9
+    }
+  ],
+  "deduplication": {
+    "exact_dropped": 0,
+    "fuzzy_dropped": 4
+  },
+  "summary": {
+    "total_docs_processed": 106235,
+    "total_docs_written": 99572,
+    "total_docs_dropped": 6663,
+    "total_chars_written": 449556378,
+    "drop_reasons": {
+      "make_min_length": 6041,
+      "language_id": 295,
+      "quality": 323,
+      "fuzzy_dedup": 4
+    },
+    "sources_skipped": []
+  },
+  "timing": {
+    "started_at": "2026-12-06T19:29:35.084987+00:00",
+    "finished_at": "2026-12-06T19:33:40.831724+00:00",
+    "duration_seconds": 245.75
+  }
+}
